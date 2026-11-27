@@ -1,6 +1,6 @@
 (function(){
   /* Larp plugin bundle for larp.
-     Built 2026-09-30T06:02:59.377Z. */
+     Built 2026-11-27T19:56:19.393Z. */
   "use strict";
   function __larpAssetId(name){
     try {
